@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kost No. 13 — a rain-ledger mystery</title>
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+  <main id="shell" aria-label="Kost No. 13 point and click game">
+    <canvas id="scene" width="1280" height="720" aria-label="Painted boarding-house scene"></canvas>
+
+    <section id="scene-plaque" aria-live="polite">
+      <strong id="scene-title">Front porch</strong>
+      <span id="scene-subtitle">serambi · rain over the gang</span>
+    </section>
+
+    <section id="objective-ribbon" aria-live="polite">
+      <small id="objective-chain">Chain 1 · the key below the runoff</small>
+      <span id="objective-text">Find a way into Room 13 before dawn reaches the drain.</span>
+    </section>
+
+    <nav id="top-actions" aria-label="Game actions">
+      <button id="notebook-button" type="button">Notebook <kbd>J</kbd></button>
+      <button id="sound-button" type="button">Rain sound</button>
+      <button id="restart-button" type="button">Restart</button>
+    </nav>
+
+    <div id="cursor-label" aria-hidden="true"></div>
+    <div id="hotspot-caption" aria-live="polite"></div>
+    <div id="toast" aria-live="polite"></div>
+
+    <section id="dialogue" aria-live="polite" hidden>
+      <div id="dialogue-portrait"></div>
+      <div id="dialogue-copy">
+        <h2 id="dialogue-name"></h2>
+        <p id="dialogue-line"></p>
+        <div id="dialogue-choices"></div>
+      </div>
+    </section>
+
+    <aside id="notebook" hidden aria-label="Laras's notebook">
+      <header>
+        <div>
+          <small>Laras's notebook</small>
+          <h2>Objective log</h2>
+        </div>
+        <button id="notebook-close" type="button" aria-label="Close notebook">×</button>
+      </header>
+      <div id="notebook-stats"></div>
+      <ol id="notebook-chains"></ol>
+      <h3>Clues copied in pencil</h3>
+      <ul id="notebook-clues"></ul>
+    </aside>
+
+    <section id="inventory-wrap" aria-label="Inventory">
+      <div id="content-meter"></div>
+      <div id="inventory"></div>
+      <div id="control-hints">click walk / inspect · item then hotspot to use · hold <kbd>H</kbd> reveal · <kbd>Esc</kbd> cancel</div>
+    </section>
+
+    <section id="start-screen">
+      <div class="title-card">
+        <p class="eyebrow">Yogyakarta · 1:47 in the morning · the rain before a disappearance</p>
+        <h1>Kost No. 13</h1>
+        <p class="tagline">A hand-painted point-and-click mystery about a boarding house that refuses to forget.</p>
+        <p id="start-counts" class="counts"></p>
+        <div class="start-actions">
+          <button id="new-game" type="button">Begin the night</button>
+          <button id="continue-game" type="button">Continue</button>
+        </div>
+        <p class="start-note">Laras has until dawn to learn why Aksa's room is empty, why the ledger page is missing, and what the roof signal was meant to call home.</p>
+      </div>
+    </section>
+
+    <section id="ending" hidden>
+      <div class="ending-card">
+        <small>Ending</small>
+        <h2>The House Answers Back</h2>
+        <p id="ending-copy"></p>
+        <p id="ending-stats"></p>
+        <div>
+          <button id="play-again" type="button">Play again</button>
+          <button id="linger" type="button">Look around the ending</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
